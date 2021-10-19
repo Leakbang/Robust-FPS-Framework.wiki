@@ -1,4 +1,3 @@
-# Godot Parallax Corrected Cubemap reflections
 This short article will showcase Godot’s implementation of cubemap reflections. Godot supports Planar reflections, Screen space reflections, and cubemap reflections. This article will only focus on demonstrating cubemap reflections.  
 
 Cubemap reflections are easy to setup and can be added to a scene by using a reflection probe node. After adding it to the scene, the size must be adjusted so that it covers the area where reflections should appear.
